@@ -1,0 +1,146 @@
+loaders:
+  - id: L1
+    name: Rahul
+    vehicle: Truck1
+
+  - id: L2
+    name: Aman
+    vehicle: Truck2
+
+  - id: L3
+    name: Amit
+    vehicle: Truck3
+
+  - id: L4
+    name: sumit
+    vehicle: Truck4
+
+  - id: L5
+    name: Manish
+    vehicle: Truck5
+
+  - id: L6
+    name: Anish
+    vehicle: Truck6
+
+  - id: L7
+    name: Mayank
+    vehicle: Truck7
+
+  - id: L8
+    name: Rajkumar
+    vehicle: Truck8
+
+  - id: L9
+    name: Navin
+    vehicle: Truck9
+
+  - id: L10
+    name: Pranav
+    vehicle: Truck10
+
+  - id: L11
+    name: Manoj
+    vehicle: Truck11
+
+
+packers:
+  - id: P1
+    name: Suresh
+
+  - id: P2
+    name: Ramesh
+
+  - id: P3
+    name: Shivani
+
+  - id: P4
+    name: Neha
+
+  - id: P5
+    name: Megha
+
+  - id: P6
+    name: Sikha
+
+  - id: P7
+    name: Mahi
+
+  - id: P8
+    name: Ansh
+
+  - id: P9
+    name: Sonu
+
+  - id: P10
+    name: Sonali
+
+  - id: P11
+    name: Mona
+
+shipments:
+  - id: S1
+    item: Furniture
+    destination: Delhi
+    loader: L1
+    packer: P1
+
+  - id: S2
+    item: Electronics
+    destination: Mumbai
+    loader: L2
+    packer: P2
+
+  - id: S3
+    item: Perfume
+    destination: Bihar
+    loader: L3
+    packer: P3
+
+  - id: S4
+    item: Electrical
+    destination: Jharkhand
+    loader: L4
+    packer: P4
+
+  - id: S5
+    item: Pcb
+    destination: Kolkata
+    loader: L5
+    packer: P5
+
+  - id: S6
+    item: Components
+    destination: Madhya pradesh
+    loader: L6
+    packer: P6
+
+  - id: S7
+    item: Raw materials
+    destination: Chattishgarh
+    loader: L7
+    packer: P7
+
+  - id: S8
+    item: Mobile
+    destination: Goa
+    loader: L8
+    packer: P8
+
+  - id: S9
+    item: Laptop
+    destination: Punjab
+    loader: L9
+    packer: P9
+
+  - id: S10
+    item: Bottle
+    destination: Kerala
+    loader: L10
+    packer: P10
+
+  - id: S11
+    item: Books
+    destination: Chennai
+    loader: L11
+    packer: P11
